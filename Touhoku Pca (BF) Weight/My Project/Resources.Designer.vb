@@ -79,15 +79,6 @@ Namespace My.Resources
         End Property
         
         '''<summary>
-        '''  Looks up a localized string similar to 22.11.28.
-        '''</summary>
-        Friend ReadOnly Property app_ver() As String
-            Get
-                Return ResourceManager.GetString("app_ver", resourceCulture)
-            End Get
-        End Property
-        
-        '''<summary>
         '''  Looks up a localized string similar to COPYRIGHT by Yami An.
         '''</summary>
         Friend ReadOnly Property cc_text() As String
@@ -121,33 +112,6 @@ Namespace My.Resources
             Get
                 Dim obj As Object = ResourceManager.GetObject("gUpdate", resourceCulture)
                 Return CType(obj,System.Drawing.Bitmap)
-            End Get
-        End Property
-        
-        '''<summary>
-        '''  Looks up a localized string similar to WUFOIOadseWMlyAo44OX44Os44Kt44Oj44K5IC0gQkYpIOmHjemHjw==.
-        '''</summary>
-        Friend ReadOnly Property key_ser() As String
-            Get
-                Return ResourceManager.GetString("key_ser", resourceCulture)
-            End Get
-        End Property
-        
-        '''<summary>
-        '''  Looks up a localized string similar to https://raw.githubusercontent.com/Tynab/Tynab/main/app/Touhoku%20Pca%20(BF)%20Weight.
-        '''</summary>
-        Friend ReadOnly Property link_app() As String
-            Get
-                Return ResourceManager.GetString("link_app", resourceCulture)
-            End Get
-        End Property
-        
-        '''<summary>
-        '''  Looks up a localized string similar to https://www.google.com/.
-        '''</summary>
-        Friend ReadOnly Property link_base() As String
-            Get
-                Return ResourceManager.GetString("link_base", resourceCulture)
             End Get
         End Property
         
